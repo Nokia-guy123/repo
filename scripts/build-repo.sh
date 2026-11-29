@@ -16,7 +16,7 @@ done
 cp "$temp/Packages" Packages
 gzip -n -9 -c Packages > Packages.gz
 {
- printf "Origin: Nokia'z repozity\nLabel: Nokia'z repozity\nIcon: https://nokia-guy123.github.io/repo/CydiaIcon.png\nSuite: stable\nVersion: 1.0\nCodename: vizble\nArchitectures: iphoneos-arm64\nComponents: main\nDescription: Tweaks by Nokia_guy123\n"
+ printf "Origin: Nokia'z repozity\nLabel: Nokia'z repozity\nIcon: https://nokia-guy123.github.io/repo/CydiaIcon.png\nSuite: stable\nVersion: 1.0\nCodename: vizble\nArchitectures: iphoneos-arm64\nComponents: main\nDescription: Home of the slop slop slop sahur tweak's (aka tweaks built with artificial idiot)\n"
  printf 'Date: %s\n' "$(LC_ALL=C date -u '+%a, %d %b %Y %H:%M:%S +0000')"
  for algorithm in MD5Sum SHA1 SHA256; do
   printf '%s:\n' "$algorithm"
