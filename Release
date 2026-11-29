@@ -1,4 +1,4 @@
-Origin: Nokia_guy123
+Origin: Nokia'z repozity
 Label: Nokia'z repozity
 Icon: https://nokia-guy123.github.io/repo/CydiaIcon.png
 Suite: stable
@@ -7,7 +7,7 @@ Codename: vizble
 Architectures: iphoneos-arm64
 Components: main
 Description: Tweaks by Nokia_guy123
-Date: Sun, 29 Nov 2026 00:36:31 +0000
+Date: Sun, 29 Nov 2026 00:42:01 +0000
 MD5Sum:
  2387aea01aacb20740b6728156bcb0e0 853 Packages
  0fe5e5dd67bfc28ad5b855aceebc0651 522 Packages.gz
