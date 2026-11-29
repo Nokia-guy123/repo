@@ -1,4 +1,4 @@
-# Nokia_guy123’s Repo
+# Nokia'z repozity
 
 slop slop slop sahur tweaks down below (vibecoded shii ✌️)
 
