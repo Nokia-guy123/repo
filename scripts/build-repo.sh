@@ -1,7 +1,7 @@
 #!/bin/sh
 set -eu
 cd "$(dirname "$0")/.."
-base=https://nokia-guy123.github.io/Repo
+base=https://nokia-guy123.github.io/repo
 temp=$(mktemp -d)
 trap 'rm -rf "$temp"' EXIT HUP INT TERM
 : > "$temp/Packages"

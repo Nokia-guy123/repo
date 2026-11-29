@@ -2,7 +2,7 @@
 
 slop slop slop sahur tweaks down below (vibecoded shii ✌️)
 
-Source URL: **https://nokia-guy123.github.io/Repo/**
+Source URL: **https://nokia-guy123.github.io/repo/**
 
 Add that URL in Sileo or Zebra. The repository currently includes VizbleTouch 1.0
 for rootless arm64e devices running iPadOS 16.1 or later.

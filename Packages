@@ -11,8 +11,8 @@ Conflicts: com.dvntm.showmytouches
 Replaces: com.dvntm.showmytouches
 Description: ShowMyTouches with Pencil hover and cursor customization.
  Includes global touch tracking and independent Touch, Pencil and cursor settings.
-Icon: https://nokia-guy123.github.io/Repo/icons/vizbletouch.png
-Depiction: https://nokia-guy123.github.io/Repo/depictions/vizbletouch/
+Icon: https://nokia-guy123.github.io/repo/icons/vizbletouch.png
+Depiction: https://nokia-guy123.github.io/repo/depictions/vizbletouch/
 Filename: debs/com.nokiaguy.vizbletouch_1.0_iphoneos-arm64.deb
 Size: 464280
 MD5sum: 9d3d51b9a44d4812c455220ea47101f1

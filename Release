@@ -6,13 +6,13 @@ Codename: vizble
 Architectures: iphoneos-arm64
 Components: main
 Description: Tweaks by Nokia_guy123
-Date: Sun, 29 Nov 2026 00:15:15 +0000
+Date: Sun, 29 Nov 2026 00:30:05 +0000
 MD5Sum:
- f8112f9c96d4ea8fe3228f4205ae8e1e 853 Packages
- 671d972d78cf3a1a2bb2e5bf7b1c213a 522 Packages.gz
+ 2387aea01aacb20740b6728156bcb0e0 853 Packages
+ 0fe5e5dd67bfc28ad5b855aceebc0651 522 Packages.gz
 SHA1:
- b2ef8f7d1a649327b76ad45fb82e1b7bd6deb8db 853 Packages
- 394a83a505df3aabe0dcddb8ee5d6999e2ff3627 522 Packages.gz
+ e0fb11208b059d05811fbf98849ce0bcac4611f3 853 Packages
+ 6f623c4c813d2728a59963a0cdaa1b745e283789 522 Packages.gz
 SHA256:
- f5ed7ad5cd14d7d5689c40b626acbbcab6d552aea713d2a1222adcbcaf5f4fd7 853 Packages
- ac100059b5a771abe376bcfbe4afa2fd7ec714adead698704c80c5619b035255 522 Packages.gz
+ de81dc2997ab926fbeddfa53825080fa5a2ee97feafb812d49e690bb90af7cbc 853 Packages
+ 5abc8c4e5ca3a7c627727c3a1a8a89efb9e9dbd37d885e67e2b3bcdcaa90defc 522 Packages.gz
