@@ -16,3 +16,8 @@ To add or update a package, copy its `.deb` into `debs/`, then run
 
 GitHub Pages publishes the root of the `main` branch. `.nojekyll` keeps the
 APT indexes and package downloads available as plain files.
+
+IslandCompat 0.2.2 adds native Dynamic Island activation and Settings controls for
+rootless iPads on iPadOS 16. Its new standalone activation and disabled startup
+pass isolated tests; visual confirmation is pending. See its depiction for
+compatibility, features and test status.

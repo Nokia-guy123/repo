@@ -40,3 +40,24 @@ MD5sum: 1af4842f9284df5688ce439edb7bea6b
 SHA1: 6a4322c6d4920e32fab3f997a89c19cf9d0247a4
 SHA256: 6ebf8db545c209b4dc4c55f7ccf6e244cb62150869ad7a6ccd330fdee3a1eb74
 
+Package: local.islandcompat
+Name: IslandCompat
+Version: 0.2.2
+Architecture: iphoneos-arm64
+Description: Dynamic Island controls for iPadOS 16.
+ Independent native activation, live activities, rotation, trackpad handling,
+ sizing, colors, corners and reset controls in Settings.
+Maintainer: Nokia_guy
+Author: Nokia_guy
+Section: Tweaks
+Tag: role::enduser
+Homepage: https://nokia-guy123.github.io/repo/
+Depends: firmware (>= 16.0), firmware (<< 17.0), ellekit, preferenceloader
+Icon: https://nokia-guy123.github.io/repo/icons/islandcompat.png
+Depiction: https://nokia-guy123.github.io/repo/depictions/islandcompat/
+Filename: debs/local.islandcompat_0.2.2_iphoneos-arm64.deb
+Size: 29768
+MD5sum: 79681307a7bc0dc7d7d99c981a4117c2
+SHA1: 6e8126ac3430b1c1941ed9f345a98f204fb8b190
+SHA256: e628f222bfbb9f5dd49e4614786c6fd8bc91a5d452ab15bd65a048644d540706
+

@@ -11,6 +11,9 @@ for package in debs/*.deb; do
  if [ "$(dpkg-deb --field "$package" Package)" = com.nokiaguy.vizbletouch ]; then
   printf 'Icon: %s/icons/vizbletouch.png\nDepiction: %s/depictions/vizbletouch/\n' "$base" "$base" >> "$temp/Packages"
  fi
+ if [ "$(dpkg-deb --field "$package" Package)" = local.islandcompat ]; then
+  printf 'Icon: %s/icons/islandcompat.png\nDepiction: %s/depictions/islandcompat/\n' "$base" "$base" >> "$temp/Packages"
+ fi
  printf 'Filename: %s\nSize: %s\nMD5sum: %s\nSHA1: %s\nSHA256: %s\n\n' "$package" "$(wc -c < "$package" | tr -d ' ')" "$(md5sum "$package" | cut -d ' ' -f 1)" "$(sha1sum "$package" | cut -d ' ' -f 1)" "$(sha256sum "$package" | cut -d ' ' -f 1)" >> "$temp/Packages"
 done
 cp "$temp/Packages" Packages
