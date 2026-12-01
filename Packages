@@ -70,6 +70,30 @@ MD5sum: dfae8ddf7cce7fd4406ff9e8884fb54f
 SHA1: 15aa17c6b2d92e3cd9d1bd3e327ea9b7e220052b
 SHA256: 8a4afd789012c17f141bcc807e4d4171de8ba5d261cd4c09c76994785572ed9f
 
+Package: com.nokiaguy.pwnedisland
+Name: PwnedIsland
+Version: 0.2.30
+Architecture: iphoneos-arm64
+Description: Dynamic Island controls for iPadOS 16.
+ Independent native activation, live activities, rotation, trackpad handling,
+ sizing, colors, corners and reset controls in Settings.
+Maintainer: Nokia_guy123
+Author: Nokia_guy123
+Section: Tweaks
+Tag: role::enduser
+Homepage: https://nokia-guy123.github.io/repo/
+Depends: firmware (>= 16.0), firmware (<< 17.0), ellekit, preferenceloader
+Provides: local.islandcompat
+Conflicts: local.islandcompat
+Replaces: local.islandcompat
+Icon: https://nokia-guy123.github.io/repo/icons/islandcompat.png
+Depiction: https://nokia-guy123.github.io/repo/depictions/islandcompat/
+Filename: debs/com.nokiaguy.pwnedisland_0.2.30_iphoneos-arm64.deb
+Size: 55164
+MD5sum: 6483b7a9b1fa6c5fdedaa384751384f8
+SHA1: c02394bf786e4cb5171beff682a71d95bf721b63
+SHA256: 1be956ce6b4504472a3bcbced9aaece32ec7af3d16b90e26beeeafd5a115bfb9
+
 Package: com.nokiaguy.vizbletouch
 Name: VizbleTouch
 Version: 1.0
