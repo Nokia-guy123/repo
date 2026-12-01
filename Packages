@@ -83,6 +83,27 @@ SHA1: 623f5837acf2052a6afa28c68537726ef279f421
 SHA256: ba114fa84451d2e8643f10fba36ae51d9ebfd2e7eae40b7c2d375d131d34058f
 
 Package: local.islandcompat
+Name: PwnedIsland
+Version: 0.2.26
+Architecture: iphoneos-arm64
+Description: Dynamic Island controls for iPadOS 16.
+ Independent native activation, live activities, rotation, trackpad handling,
+ sizing, colors, corners and reset controls in Settings.
+Maintainer: Nokia_guy
+Author: Nokia_guy
+Section: Tweaks
+Tag: role::enduser
+Homepage: https://nokia-guy123.github.io/repo/
+Depends: firmware (>= 16.0), firmware (<< 17.0), ellekit, preferenceloader
+Icon: https://nokia-guy123.github.io/repo/icons/islandcompat.png
+Depiction: https://nokia-guy123.github.io/repo/depictions/islandcompat/
+Filename: debs/local.islandcompat_0.2.26_iphoneos-arm64.deb
+Size: 55132
+MD5sum: 73fbcc40996bac151433b8891ce2796d
+SHA1: 0c31f3d36d68b95dbeace39466bb3cef38dfc818
+SHA256: 3e1dcfdbdd5b425bb0e000d28a119edf9af68ef3d3f1dd61cb2b865c20566e3a
+
+Package: local.islandcompat
 Name: IslandCompat
 Version: 0.2.2
 Architecture: iphoneos-arm64
