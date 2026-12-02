@@ -17,7 +17,7 @@ To add or update a package, copy its `.deb` into `debs/`, then run
 GitHub Pages publishes the root of the `main` branch. `.nojekyll` keeps the
 APT indexes and package downloads available as plain files.
 
-PwnedIsland 0.2.30 adds native Dynamic Island activation and Settings controls for
-rootless iPads on iPadOS 16. Its standalone activation and disabled startup
+PwnedIsland 0.2.31 adds native Dynamic Island activation and Settings controls for
+rootless iPads on iPadOS 16 and 17. Its standalone activation and disabled startup
 pass startup checks; core Island behavior has been user-tested. See its depiction for
 compatibility, features and test status.
