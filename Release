@@ -7,13 +7,13 @@ Codename: vizble
 Architectures: iphoneos-arm64
 Components: main
 Description: Home of the slop slop slop sahur tweaks (aka tweaks built with artificial idiot)
-Date: Wed, 02 Dec 2026 08:08:14 +0000
+Date: Sat, 05 Dec 2026 20:15:56 +0000
 MD5Sum:
- 0426a356bff9d937ed27bd8383c84a8e 10211 Packages
- 31cf5bc179f462a814b0a10deca33f60 1848 Packages.gz
+ dcd256acc499ae963119454be5736d70 11078 Packages
+ 0b0c116917f52b19946ef14069653192 1957 Packages.gz
 SHA1:
- 89a7615b9fcb4633e38482c46de53595da5ac3a4 10211 Packages
- 7b5a70777af982f737556d1cce10905dd8afa080 1848 Packages.gz
+ 83b9ca90698b92229d5bb4e83e4c18373350072c 11078 Packages
+ 14d29e881d10a0aa42d4f10a9a5bfd322a0c0aab 1957 Packages.gz
 SHA256:
- 7700c9ae38e02d1461615975e92a2d69d4c96cb0663dc8a7f6dc0730484d0065 10211 Packages
- 6d0ecd0abf9cc3444a2e586658361152f86f372246f09c05be247573ab056e10 1848 Packages.gz
+ 532f5ceeafdcdfa177e03894b17553d5f08d1df822ea462e5d37661b9204dca1 11078 Packages
+ b6a0a8f3ca2ad1b5180a94895ec41eeacdaaa5c5d1941d10c26e7dd753d5556d 1957 Packages.gz

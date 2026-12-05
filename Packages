@@ -234,6 +234,27 @@ SHA256: 73afea94f16b1dda249a488d3d01f969f24149e58850b0cba5901d693e304c99
 
 Package: com.nokiaguy.vizbletouch
 Name: VizbleTouch
+Version: 1.1.2
+Architecture: iphoneos-arm64
+Section: Tweaks
+Maintainer: Nokia_guy123
+Author: Nokia_guy123
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 16.1)
+Provides: com.dvntm.showmytouches
+Conflicts: com.dvntm.showmytouches
+Replaces: com.dvntm.showmytouches
+Description: ShowMyTouches with Pencil hover and cursor customization.
+ Includes global touch tracking and independent Touch, Pencil and cursor settings.
+Icon: https://nokia-guy123.github.io/repo/icons/vizbletouch.png
+Depiction: https://nokia-guy123.github.io/repo/depictions/vizbletouch/
+Filename: debs/com.nokiaguy.vizbletouch_1.1.2_iphoneos-arm64.deb
+Size: 466186
+MD5sum: d3ab528131f9fb0c1baf8c0b0bd7877d
+SHA1: 2ac83868630d592388bc7a875387e1d6b491d22e
+SHA256: c2682ab23dd7b23986defc57e1b0e94d74c242e731209be9f033ad42a3189d8a
+
+Package: com.nokiaguy.vizbletouch
+Name: VizbleTouch
 Version: 1.1
 Architecture: iphoneos-arm64
 Section: Tweaks
